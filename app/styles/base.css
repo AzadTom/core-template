@@ -1,0 +1,316 @@
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis:not(.lenis-autoToggle).lenis-stopped {
+  overflow: clip;
+}
+.lenis [data-lenis-prevent],
+.lenis [data-lenis-prevent-wheel],
+.lenis [data-lenis-prevent-touch],
+.lenis [data-lenis-prevent-vertical],
+.lenis [data-lenis-prevent-horizontal] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-smooth iframe {
+  pointer-events: none;
+}
+.lenis.lenis-autoToggle {
+  transition-behavior: allow-discrete;
+  transition-property: overflow;
+  transition-duration: 1ms;
+}
+*,
+:before,
+:after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+body {
+  font-family: var(--font-body);
+  color: var(--color-text-muted);
+  background-color: var(--color-bg-page);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-size: 1rem;
+  line-height: 1.5;
+  overflow-x: clip;
+}
+img,
+picture,
+video,
+canvas,
+svg {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+input,
+button,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+button {
+  cursor: pointer;
+  background: 0 0;
+  border: none;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+ul,
+ol {
+  list-style: none;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  overflow-wrap: break-word;
+  line-height: 1.2;
+}
+p {
+  overflow-wrap: break-word;
+}
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+}
+.container--padded {
+  padding-inline: var(--container-padding);
+}
+.sr-only {
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  position: absolute;
+  overflow: hidden;
+}
+.sr-only:focus {
+  clip: auto;
+  background-color: var(--color-bg-white);
+  width: auto;
+  height: auto;
+  color: var(--color-text-primary);
+  border-radius: var(--radius-md);
+  z-index: 9999;
+  margin: 0;
+  padding: 0.75rem 1rem;
+  position: fixed;
+  top: 0.5rem;
+  left: 0.5rem;
+}
+.t-display {
+  font-family: var(--font-heading) !important;
+  letter-spacing: -0.05em !important;
+  font-size: 6.25rem !important;
+  font-weight: 400 !important;
+  line-height: 1 !important;
+}
+.t-heading {
+  font-family: var(--font-heading) !important;
+  letter-spacing: -0.05em !important;
+  font-size: 4.5rem !important;
+  font-weight: 400 !important;
+  line-height: 1 !important;
+}
+.t-heading-md {
+  font-family: var(--font-heading) !important;
+  letter-spacing: -0.05em !important;
+  font-size: 4rem !important;
+  font-weight: 400 !important;
+  line-height: 1 !important;
+}
+.t-heading-sm {
+  font-family: var(--font-heading) !important;
+  letter-spacing: -0.05em !important;
+  font-size: 3rem !important;
+  font-weight: 400 !important;
+  line-height: 1 !important;
+}
+.t-stat {
+  font-family: var(--font-heading) !important;
+  letter-spacing: -0.05em !important;
+  font-size: 2.5rem !important;
+  font-weight: 400 !important;
+  line-height: 1 !important;
+}
+.t-title {
+  font-family: var(--font-heading) !important;
+  letter-spacing: -0.05em !important;
+  font-size: 2rem !important;
+  font-weight: 400 !important;
+  line-height: 1 !important;
+}
+.t-title-sm {
+  font-family: var(--font-heading) !important;
+  letter-spacing: -0.05em !important;
+  font-size: 1.75rem !important;
+  font-weight: 400 !important;
+  line-height: 1 !important;
+}
+.t-statement {
+  font-family: var(--font-heading) !important;
+  letter-spacing: -0.05em !important;
+  font-size: 1.75rem !important;
+  font-weight: 400 !important;
+  line-height: 1.2 !important;
+}
+.t-brand {
+  font-family: var(--font-mono) !important;
+  letter-spacing: -0.03em !important;
+  font-size: 1.5rem !important;
+  font-weight: 400 !important;
+  line-height: 1 !important;
+}
+@media (width<=991px) {
+  .t-display {
+    font-size: 4.5rem !important;
+  }
+  .t-heading {
+    font-size: 3.5rem !important;
+  }
+  .t-heading-md {
+    font-size: 3.25rem !important;
+  }
+  .t-heading-sm {
+    font-size: 2.5rem !important;
+  }
+  .t-stat {
+    font-size: 2.25rem !important;
+  }
+  .t-title {
+    font-size: 1.75rem !important;
+  }
+  .t-title-sm,
+  .t-statement {
+    font-size: 1.625rem !important;
+  }
+  .t-brand {
+    font-size: 1.375rem !important;
+  }
+}
+@media (width<=767px) {
+  .t-display {
+    font-size: 3.5rem !important;
+  }
+  .t-heading {
+    font-size: 2.75rem !important;
+  }
+  .t-heading-md {
+    font-size: 2.5rem !important;
+  }
+  .t-heading-sm {
+    font-size: 2.125rem !important;
+  }
+  .t-stat {
+    font-size: 2rem !important;
+  }
+  .t-title {
+    font-size: 1.625rem !important;
+  }
+  .t-title-sm,
+  .t-statement {
+    font-size: 1.5rem !important;
+  }
+  .t-brand {
+    font-size: 1.25rem !important;
+  }
+}
+@media (width<=479px) {
+  .t-display {
+    font-size: 2.5rem !important;
+  }
+  .t-heading {
+    font-size: 2.125rem !important;
+  }
+  .t-heading-md {
+    font-size: 2rem !important;
+  }
+  .t-heading-sm,
+  .t-stat {
+    font-size: 1.75rem !important;
+  }
+  .t-title {
+    font-size: 1.375rem !important;
+  }
+  .t-title-sm,
+  .t-statement,
+  .t-brand {
+    font-size: 1.25rem !important;
+  }
+}
+.section-label {
+  font-family: var(--font-body);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--color-text-white);
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.43;
+}
+.t-body {
+  font-family: var(--font-body);
+  letter-spacing: -0.03em;
+  color: var(--color-text-muted);
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+.t-mono {
+  font-family: var(--font-mono);
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+.t-mono--tight {
+  line-height: 1.25;
+}
+.t-mono--bold {
+  font-weight: 700;
+}
+.t-mono-sm {
+  font-family: var(--font-mono);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.43;
+}
+.t-mono-wide {
+  font-family: var(--font-mono);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+.t-mono-wide--sm {
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.43;
+}

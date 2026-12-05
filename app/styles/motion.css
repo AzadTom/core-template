@@ -1,0 +1,35 @@
+[data-motion]
+  :is(
+    .header__brand,
+    .header__bullet,
+    .header .btn,
+    .hero__photo,
+    .hero__stat,
+    .hero__card,
+    .wwm__frame,
+    .wwm__shot-frame,
+    .work__frame,
+    .est__panel
+  ):not(.is-in) {
+  clip-path: inset(0 0 100%);
+}
+[data-motion] .hero__block:not(.is-in) {
+  scale: 1 0;
+}
+[data-motion] :is(.hero__rule, .hero__stat-rule):not(.is-in) .tick__mark {
+  opacity: 0;
+}
+[data-motion] .est__dash:not(.is-in) {
+  transform-origin: 0;
+  scale: var(--draw, 0) 1;
+}
+[data-motion] :is(.est__body, .est__cta):not(.is-in) {
+  opacity: 0;
+}
+[data-motion] .footer__brand:not(.is-in) {
+  translate: 0 var(--rise, 110%);
+}
+/* React renders the letter markup. Motion changes its presentation. */
+[data-motion] .is-split:not(.is-in) .rv-char {
+  color: transparent;
+}
