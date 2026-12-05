@@ -1,0 +1,14 @@
+:root {
+  --alva-font-body: "Graphik Web", Arial, sans-serif;
+  --alva-color-ink: #000;
+  --alva-color-white: #fff;
+  --alva-color-accent: #4462ee;
+  --alva-color-muted: #555;
+  --alva-color-border: #d9d9d9;
+  --alva-space-small: .5rem;
+  --alva-space-medium: 1rem;
+  --alva-space-large: 1.5rem;
+  --alva-radius-input: .5rem;
+  --alva-radius-card: 1.5rem;
+  --alva-radius-pill: 999px;
+}

@@ -1,5 +1,7 @@
-node_modules/
 .next/
-.reference/
+node_modules/
+.npm-cache/
 *.tsbuildinfo
 next-env.d.ts
+.env*
+.reference/

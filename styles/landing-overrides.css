@@ -1,0 +1,32 @@
+body.home-2 { overflow-x: clip; }
+
+html:not(.landing-motion) .preloader { display: none; }
+.home-2 .featured-projects .featured-projects_slides .featured-projects_slide { opacity: 1; transform: none; }
+
+:focus-visible {
+  outline: 2px solid var(--alva-color-accent);
+  outline-offset: 4px;
+}
+
+.landing-dialog {
+  width: min(34rem, calc(100% - 2rem));
+  max-height: 92dvh;
+  margin: auto;
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  border: 0;
+  border-radius: var(--alva-radius-card);
+  color: var(--alva-color-ink);
+  background: var(--alva-color-white);
+  font-family: var(--alva-font-body);
+  overscroll-behavior: contain;
+}
+
+.landing-dialog::backdrop { background: rgb(0 0 0 / .55); }
+.landing-dialog-close { position: absolute; top: .6rem; right: 1rem; font-size: 1.6rem; }
+.landing-dialog-tabs { display: flex; flex-wrap: wrap; gap: var(--alva-space-small); margin: var(--alva-space-medium) 0; }
+.landing-dialog-tabs button { padding: .5rem .75rem; border: 1px solid var(--alva-color-border); border-radius: var(--alva-radius-pill); }
+.landing-dialog-tabs [aria-pressed="true"] { background: var(--alva-color-ink); color: var(--alva-color-white); }
+.landing-dialog h2 { font-size: clamp(1.5rem, 4vw, 2.2rem); margin-bottom: var(--alva-space-large); }
+.landing-dialog form, .landing-dialog label { display: grid; gap: var(--alva-space-small); }
+.landing-dialog form { gap: var(--alva-space-medium); }
+.landing-dialog :is(input, textarea, select) { width: 100%; padding: .75rem; border: 1px solid var(--alva-color-border); border-radius: var(--alva-radius-input); background: var(--alva-color-white); }
