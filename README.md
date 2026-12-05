@@ -32,9 +32,9 @@ npm start
 | Header and footer destinations                              | [data/navigation.ts](data/navigation.ts)   |
 | Buttons, rulers, project cards, carousel, and FAQ accordion | [components/ui](components/ui)             |
 
-Edit shared colors, font families, spacing, radii, and motion tokens in [app/styles/tokens.css](app/styles/tokens.css). Typography and layout utilities live in [app/styles/base.css](app/styles/base.css). Section styles and responsive overrides live in the matching files under [app/styles](app/styles). These styles retain the reference’s 479px, 767px, and 991px breakpoints and its height-based rules for the services gallery.
+Style sections and UI with Tailwind utilities in the components. Shared utility strings for typography and layout live in [components/ui/styles.ts](components/ui/styles.ts). [global.css](app/styles/global.css) defines the Tailwind theme and shared variants. [font.css](app/styles/font.css) loads the local fonts.
 
-[components/motion/reveals.ts](components/motion/reveals.ts) controls the entrance animations. [components/motion/scroll-scenes.ts](components/motion/scroll-scenes.ts) controls the hero and statement, services gallery, and desktop project details during scroll. GSAP and ScrollTrigger drive the reveals and scroll effects, Lenis handles smooth scrolling, and Swiper handles the mobile project carousel. CSS handles the button and link hover states.
+[components/motion/reveals.ts](components/motion/reveals.ts) uses Motion’s animation API for the entrance effects. [components/motion/scroll-scenes.ts](components/motion/scroll-scenes.ts) uses Motion’s scroll tracking for the hero and statement, services gallery, and desktop project details. Lenis handles smooth scrolling, and Swiper handles the mobile project carousel.
 
 The original photos, responsive project image variants, both hero video formats, and the variable fonts are served from [public/assets](public/assets). Font licenses are in [public/assets/fonts](public/assets/fonts). The compiled reference stylesheet and scripts were retrieved from the page origin. [Original Timber page](https://timber.temlis.workers.dev/)
 

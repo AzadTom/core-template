@@ -1,63 +1,63 @@
-import gsap from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { carouselQuery, desktopQuery } from "./settings";
+import { scrollInfo } from "motion";
+import { carouselQuery, cubicInOut, desktopQuery } from "./settings";
 
-const clamp = gsap.utils.clamp(0, 1);
+const clamp = (value: number) => Math.max(0, Math.min(1, value));
 
 export function mountHeroScroll() {
   const pin = document.querySelector<HTMLElement>(".hero__pin")!;
   const windowFrame = pin.querySelector<HTMLElement>(".hero__window")!;
-  const photo = pin.querySelector(".hero__photo")!;
+  const photo = pin.querySelector<HTMLElement>(".hero__photo")!;
   const statement = document.querySelector<HTMLElement>(".statement")!;
-  const start = statement.querySelector(".statement__half--start");
-  const end = statement.querySelector(".statement__half--end");
-  const letters = statement.querySelectorAll<HTMLElement>(".statement__char");
-  const dissolve = gsap.timeline({ paused: true });
-
-  letters.forEach((letter, index) => {
-    const at = 0.1 + index * 0.008;
-    dissolve.to(
+  const start = statement.querySelector<HTMLElement>(
+    ".statement__half--start",
+  )!;
+  const end = statement.querySelector<HTMLElement>(".statement__half--end")!;
+  const letters = Array.from(
+    statement.querySelectorAll<HTMLElement>(".statement__char"),
+    (letter) => ({
       letter,
-      {
-        backgroundColor: "var(--motion-reveal-color)",
-        duration: 0.09,
-        ease: "power2.in",
-      },
-      at,
-    );
-    dissolve.to(
-      letter.firstElementChild,
-      { opacity: 0, duration: 0.09, ease: "power2.in" },
-      at,
-    );
-    dissolve.to(
-      letter,
-      { opacity: 0, duration: 0.12, ease: "power2.inOut" },
-      at + 0.12,
-    );
-  });
+      glyph: letter.firstElementChild as HTMLElement,
+    }),
+  );
+  const dissolveDuration = 0.34 + (letters.length - 1) * 0.008;
+  let lastProgress = -1;
+  let lastWidth = 0;
 
-  function render({ progress }: ScrollTrigger) {
+  function render() {
+    const progress = clamp(
+      -statement.getBoundingClientRect().top / (pin.clientHeight * 3),
+    );
+    if (
+      innerWidth === lastWidth &&
+      progress === lastProgress &&
+      (progress === 0 || progress === 1)
+    )
+      return;
+    lastProgress = progress;
+    lastWidth = innerWidth;
     const horizontal = Math.min(1, progress * 2);
-    gsap.set(windowFrame, {
-      clipPath: progress
-        ? `inset(${progress * 25}% ${horizontal * 50}%)`
-        : "none",
-    });
-    gsap.set(photo, { scale: 1 + progress * 0.5 });
+    windowFrame.style.clipPath = progress
+      ? `inset(${progress * 25}% ${horizontal * 50}%)`
+      : "none";
+    photo.style.setProperty("--hero-scroll-zoom", String(1 + progress * 0.5));
     const offset = innerWidth * 0.6 * (1 - horizontal);
-    gsap.set(start, { x: -offset });
-    gsap.set(end, { x: offset });
-    dissolve.progress(clamp((progress * 3 - 1.67) / 0.33));
+    start.style.transform = `translateX(${-offset}px)`;
+    end.style.transform = `translateX(${offset}px)`;
+
+    const elapsed = clamp((progress * 3 - 1.67) / 0.33) * dissolveDuration;
+    letters.forEach(({ letter, glyph }, index) => {
+      const time = elapsed - 0.1 - index * 0.008;
+      const fill = clamp(time / 0.09);
+      const fade = clamp((time - 0.12) / 0.12);
+      letter.style.backgroundColor = fill
+        ? `color-mix(in srgb, var(--motion-reveal-color) ${fill ** 3 * 100}%, transparent)`
+        : "";
+      letter.style.opacity = String(1 - cubicInOut(fade));
+      glyph.style.opacity = String(1 - fill);
+    });
   }
 
-  ScrollTrigger.create({
-    trigger: statement,
-    start: "top top",
-    end: () => `+=${pin.clientHeight * 3}`,
-    onUpdate: render,
-    onRefresh: render,
-  });
+  return onViewportChange(render);
 }
 
 export function mountServicesScroll(motion: boolean) {
@@ -83,11 +83,9 @@ export function mountServicesScroll(motion: boolean) {
       const after = Math.min(items.length - 1, before + 1);
       const center = (item: HTMLElement) =>
         item.offsetTop + item.offsetHeight / 2;
-      const midpoint = gsap.utils.interpolate(
-        center(items[before]),
-        center(items[after]),
-        position - before,
-      );
+      const from = center(items[before]);
+      const midpoint =
+        from + (center(items[after]) - from) * (position - before);
       list.style.transform = `translate3d(0, ${viewport.clientHeight / 2 - midpoint}px, 0)`;
       index = Math.round(position);
     } else {
@@ -164,74 +162,55 @@ export function mountWorkScroll(motion: boolean) {
     });
   }
 
-  if (motion) {
-    const photos = list.querySelectorAll<HTMLElement>(".work__photo");
-    function updateDrift({ progress }: ScrollTrigger) {
+  if (!motion) return onViewportChange(updateDetail);
+
+  const photos = list.querySelectorAll<HTMLElement>(".work__photo");
+  const stopDrift = scrollInfo(
+    ({ y }) => {
       photos.forEach((photo) =>
-        photo.style.setProperty("--drift", progress.toFixed(4)),
+        photo.style.setProperty("--drift", y.progress.toFixed(4)),
       );
+    },
+    {
+      target: list,
+      offset: ["start end", "end start"],
+      trackContentSize: true,
+    },
+  );
+
+  const stopLayout = onViewportChange(() => {
+    if (!desktop.matches) {
+      aside.style.top = rail.style.top = "";
+      aside.style.transform =
+        rail.style.transform =
+        details.style.transform =
+          "";
+      return;
     }
-    ScrollTrigger.create({
-      trigger: list,
-      start: "top bottom",
-      end: "bottom top",
-      onUpdate: updateDrift,
-      onRefresh: updateDrift,
-    });
+    const listBounds = list.getBoundingClientRect();
+    const stickyTop = innerHeight * 0.12;
+    aside.style.top = rail.style.top = `${stickyTop}px`;
+    const start = innerHeight * 0.25;
+    const runway = innerHeight * 0.13;
+    const travel = clamp((start - listBounds.top) / (2 * runway)) * 2 * runway;
+    const easedTop = start - travel + travel ** 2 / (4 * runway);
+    const horizontalOffset =
+      listBounds.left - aside.getBoundingClientRect().left;
+    const offset =
+      horizontalOffset * (1 - cubicInOut(clamp(travel / (innerHeight * 0.15))));
+    details.style.transform = `translateX(${offset}px)`;
+    aside.style.transform =
+      rail.style.transform = `translateY(${easedTop - Math.max(start - travel, stickyTop)}px)`;
+    updateDetail();
+  });
 
-    const ease = gsap.parseEase("power2.inOut");
-    let horizontalOffset = 0;
-    let listOffset = 0;
-    let stickyTop = 0;
-
-    function measure() {
-      gsap.set(details, { x: 0 });
-      gsap.set([aside, rail], { y: 0 });
-      horizontalOffset = desktop.matches
-        ? list.getBoundingClientRect().left - aside.getBoundingClientRect().left
-        : 0;
-      listOffset =
-        list.getBoundingClientRect().top - section.getBoundingClientRect().top;
-      stickyTop = innerHeight * 0.12;
-      aside.style.top = rail.style.top = desktop.matches
-        ? `${stickyTop}px`
-        : "";
-    }
-
-    function render({ progress }: ScrollTrigger) {
-      if (!desktop.matches) {
-        gsap.set(details, { x: 0 });
-        gsap.set([aside, rail], { y: 0 });
-        return;
-      }
-      const start = innerHeight * 0.25;
-      const runway = innerHeight * 0.13;
-      const travel = progress * 2 * runway;
-      const easedTop = start - travel + travel ** 2 / (4 * runway);
-      gsap.set(details, {
-        x: horizontalOffset * (1 - ease(clamp(travel / (innerHeight * 0.15)))),
-      });
-      gsap.set([aside, rail], {
-        y: easedTop - Math.max(start - travel, stickyTop),
-      });
-      updateDetail();
-    }
-
-    measure();
-    ScrollTrigger.create({
-      trigger: section,
-      start: () => `top top+=${0.25 * innerHeight - listOffset}`,
-      end: () => `top top+=${-0.01 * innerHeight - listOffset}`,
-      onRefreshInit: measure,
-      onUpdate: render,
-      onRefresh: render,
-    });
-  }
-
-  return onViewportChange(updateDetail);
+  return () => {
+    stopLayout();
+    stopDrift();
+  };
 }
 
-function onViewportChange(render: () => void) {
+export function onViewportChange(render: () => void) {
   let frame = 0;
   let active = true;
   const schedule = () => {
@@ -241,14 +220,14 @@ function onViewportChange(render: () => void) {
       render();
     });
   };
-  addEventListener("scroll", schedule, { passive: true });
+  const stopScroll = scrollInfo(schedule, { trackContentSize: true });
   addEventListener("resize", schedule);
   document.fonts.ready.then(schedule);
   render();
 
   return () => {
     active = false;
-    removeEventListener("scroll", schedule);
+    stopScroll();
     removeEventListener("resize", schedule);
     cancelAnimationFrame(frame);
   };

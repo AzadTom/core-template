@@ -5,6 +5,8 @@ import type { Faq } from "@/data/faq";
 import { durationInMs, reducedMotionQuery } from "@/components/motion/settings";
 import { Icon } from "./icons";
 
+import { type } from "./styles";
+
 function isExpanded(item: HTMLDetailsElement) {
   return item.open && !item.classList.contains("is-closing");
 }
@@ -67,29 +69,45 @@ export function FaqAccordion({ items }: { items: readonly Faq[] }) {
   }
 
   return (
-    <div className="faq__list" ref={list}>
+    <div
+      className="flex min-w-0 flex-none flex-col desktop:flex-[40.8125rem]"
+      ref={list}
+    >
       {items.map((faq, index) => (
         <details
-          className="faq__item"
+          className="faq__item group/faq cursor-pointer border-b border-border py-6 tablet:py-7 desktop:py-8 [&:first-of-type]:pt-0"
           key={faq.number}
           name="faq"
           open={index === 0}
           onClick={toggle}
         >
-          <summary className="faq__q">
-            <span className="faq__num t-mono">{faq.number}</span>
-            <h3 className="faq__question t-title-sm">{faq.question}</h3>
-            <span className="faq__icon" aria-hidden="true">
-              <span className="faq__icon-open">
+          <summary className="faq__q flex min-h-11 list-none items-center gap-4 phone:gap-6 tablet:min-h-0 tablet:items-start focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent [&::-webkit-details-marker]:hidden">
+            <span
+              className={`w-7 flex-none text-text-white phone:w-8 ${type.mono}`}
+            >
+              {faq.number}
+            </span>
+            <h3
+              className={`min-w-0 flex-auto pt-0.5 text-text-white ${type.titleSmall}`}
+            >
+              {faq.question}
+            </h3>
+            <span
+              className="flex size-6 flex-none items-center justify-center text-text-white desktop:pointer-fine:group-hover/faq:text-accent"
+              aria-hidden="true"
+            >
+              <span className="hidden group-[&[open]:not(.is-closing)]/faq:block">
                 <Icon name="minus" />
               </span>
-              <span className="faq__icon-closed">
+              <span className="group-[&[open]:not(.is-closing)]/faq:hidden">
                 <Icon name="plus" />
               </span>
             </span>
           </summary>
-          <div className="faq__panel">
-            <p className="faq__a t-body">{faq.answer}</p>
+          <div className="faq__panel hidden overflow-clip group-open/faq:block">
+            <p className={`pt-3 pl-11 phone:pl-14 ${type.body}`}>
+              {faq.answer}
+            </p>
           </div>
         </details>
       ))}

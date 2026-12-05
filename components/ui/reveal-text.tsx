@@ -13,7 +13,10 @@ export function RevealText({ text }: { text: string }) {
                 {/\s/.test(word)
                   ? word
                   : Array.from(word, (character, index) => (
-                      <span className="rv-char" key={index}>
+                      <span
+                        className="rv-char [[data-motion]_.is-split:not(.is-in)_&]:text-transparent"
+                        key={index}
+                      >
                         {character}
                       </span>
                     ))}

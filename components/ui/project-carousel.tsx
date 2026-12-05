@@ -9,6 +9,9 @@ import {
 } from "@/components/motion/settings";
 import { Icon } from "./icons";
 
+const arrowStyle =
+  "flex size-11 cursor-pointer items-center justify-center bg-bg-white text-text-primary transition-opacity duration-150 ease-[ease] aria-disabled:cursor-default aria-disabled:opacity-40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent";
+
 export function ProjectCarousel({
   children,
   lead,
@@ -90,15 +93,21 @@ export function ProjectCarousel({
 
   return (
     <>
-      <div className="work__list" ref={listRef}>
+      <div
+        className="work__list group/carousel flex min-w-0 flex-none touch-pan-y flex-col gap-10 desktop:flex-[0_41rem] desktop:touch-auto max-desktop:no-script:touch-auto max-desktop:no-script:snap-x max-desktop:no-script:snap-mandatory max-desktop:no-script:overflow-x-auto"
+        ref={listRef}
+      >
         {lead}
-        <div className="work__track" id="work-track">
+        <div
+          className="work__track flex box-content desktop:contents max-desktop:group-[&:not(.swiper-initialized)]/carousel:gap-4"
+          id="work-track"
+        >
           {children}
         </div>
       </div>
-      <div className="work__nav">
+      <div className="work__nav flex gap-2 self-center desktop:hidden no-script:hidden">
         <button
-          className="work__arrow"
+          className={arrowStyle}
           type="button"
           aria-label="Previous project"
           aria-controls="work-track"
@@ -107,12 +116,12 @@ export function ProjectCarousel({
             if (!edges.beginning) swiperRef.current?.slidePrev();
           }}
         >
-          <span className="work__arrow-icon work__arrow-icon--prev">
+          <span className="flex rotate-180">
             <Icon name="arrow" />
           </span>
         </button>
         <button
-          className="work__arrow"
+          className={arrowStyle}
           type="button"
           aria-label="Next project"
           aria-controls="work-track"
@@ -121,7 +130,7 @@ export function ProjectCarousel({
             if (!edges.end) swiperRef.current?.slideNext();
           }}
         >
-          <span className="work__arrow-icon">
+          <span className="flex">
             <Icon name="arrow" />
           </span>
         </button>

@@ -5,19 +5,13 @@ const logoPaths = {
     "M239.286 80.5126H158.21V0H80.5125C80.5125 44.479 44.479 80.5126 0 80.5126V158.21H80.5125V238.723H158.21C158.21 194.244 194.807 158.21 239.286 158.21V80.5126Z",
 };
 
-export function TimberMark({
-  className,
-  large = false,
-}: {
-  className?: string;
-  large?: boolean;
-}) {
+export function TimberMark({ large = false }: { large?: boolean }) {
   const width = large ? 239.286 : 20.0472;
   const height = large ? 238.723 : 20;
 
   return (
     <svg
-      className={className}
+      className="h-auto max-w-full"
       width={width}
       height={height}
       viewBox={`0 0 ${width} ${height}`}

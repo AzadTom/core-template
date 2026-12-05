@@ -40,7 +40,7 @@ export function HeroVideo() {
   return (
     <video
       ref={videoRef}
-      className="hero__photo"
+      className="hero__photo block h-full w-full object-cover [scale:calc(var(--hero-scroll-zoom,1)*var(--hero-intro-zoom,1))] unrevealed:[clip-path:inset(0_0_100%)]"
       poster="/assets/images/hero-poster.webp"
       width={1920}
       height={1080}

@@ -14,7 +14,15 @@ const motionBootstrap = `
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html
+      lang="en"
+      suppressHydrationWarning
+      className="scroll-smooth motion-reduce:scroll-auto
+        [--container-padding:1rem] phone:[--container-padding:1.5rem] tablet:[--container-padding:2rem] desktop:[--container-padding:3.25rem]
+        [--section-py:3.5rem] phone:[--section-py:4rem] tablet:[--section-py:5rem] desktop:[--section-py:7.5rem]
+        [&.lenis.lenis-stopped:not(.lenis-autoToggle)]:overflow-clip
+        [&.lenis-autoToggle]:transition-[overflow] [&.lenis-autoToggle]:duration-1 [&.lenis-autoToggle]:transition-discrete"
+    >
       <head>
         <title>
           Timber — Custom cabinetry, built-ins and closets in Brooklyn
@@ -23,7 +31,9 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
         <script dangerouslySetInnerHTML={{ __html: motionBootstrap }} />
       </head>
-      <body>{children}</body>
+      <body className="overflow-x-clip bg-bg-page font-body text-base/normal text-text-muted antialiased [&_p]:wrap-break-word [&_:is(h1,h2,h3)]:wrap-break-word">
+        {children}
+      </body>
     </html>
   );
 }

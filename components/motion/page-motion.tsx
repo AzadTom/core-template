@@ -1,8 +1,7 @@
 "use client";
 
 import { useLayoutEffect } from "react";
-import gsap from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { cancelFrame, frame } from "motion";
 import Lenis from "lenis";
 import {
   mountHeroScroll,
@@ -67,7 +66,6 @@ export function PageMotion() {
     const root = document.documentElement;
     let cleanup = () => {};
     let first = true;
-    gsap.registerPlugin(ScrollTrigger);
 
     function mountStaticScenes() {
       const stopServices = mountServicesScroll(false);
@@ -88,47 +86,37 @@ export function PageMotion() {
       }
 
       root.setAttribute("data-motion", "");
-      const context = gsap.context(() => {});
       const lenis = new Lenis({
         lerp: 0.1,
         smoothWheel: true,
         syncTouch: false,
       });
-      const tick = (seconds: number) => lenis.raf(seconds * 1000);
+      const tick = ({ timestamp }: { timestamp: number }) =>
+        lenis.raf(timestamp);
       const removeAnchorHandler = followAnchors(lenis);
       const cleanups: (() => void)[] = [];
       let refresh = 0;
-      let mounted = true;
 
       cleanup = () => {
-        mounted = false;
         cancelAnimationFrame(refresh);
         cleanups.forEach((dispose) => dispose());
         removeAnchorHandler();
-        gsap.ticker.remove(tick);
+        cancelFrame(tick);
         lenis.destroy();
-        context.revert();
         clearMotionStyles();
         root.removeAttribute("data-motion");
       };
 
       try {
-        lenis.on("scroll", ScrollTrigger.update);
-        gsap.ticker.add(tick);
-        context.add(() => {
-          mountHeroScroll();
-          cleanups.push(mountServicesScroll(true));
-          cleanups.push(mountWorkScroll(true));
-          cleanups.push(mountReveals());
-        });
+        frame.update(tick, true);
+        cleanups.push(mountHeroScroll());
+        cleanups.push(mountServicesScroll(true));
+        cleanups.push(mountWorkScroll(true));
+        cleanups.push(mountReveals());
         const hash = first ? location.hash.slice(1) : "";
         refresh = requestAnimationFrame(() => {
-          ScrollTrigger.refresh();
           const target = document.getElementById(hash);
           if (target) lenis.scrollTo(target, { immediate: true });
-        });
-        document.fonts.ready.then(() => {
-          if (mounted) ScrollTrigger.refresh();
         });
       } catch (error) {
         cleanup();
