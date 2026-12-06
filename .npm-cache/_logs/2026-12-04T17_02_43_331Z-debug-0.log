@@ -1,0 +1,55 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.2
+2 info using node@v22.14.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\Azad\Projects\clone-alma\.npmrc
+5 silly config load:file:C:\Users\HONOR\.npmrc
+6 silly config load:file:C:\Users\HONOR\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm exec playwright install chromium
+8 verbose argv "exec" "--yes" "--package" "playwright@1.58.2" "--cache" ".npm-cache" "--" "playwright" "install" "chromium"
+9 verbose logfile logs-max:10 dir:D:\Azad\Projects\clone-alma\.npm-cache\_logs\2026-12-04T17_02_43_331Z-
+10 verbose logfile D:\Azad\Projects\clone-alma\.npm-cache\_logs\2026-12-04T17_02_43_331Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 http fetch GET 200 https://registry.npmjs.org/playwright 2696ms (cache miss)
+14 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+15 silly idealTree buildDeps
+16 silly fetch manifest playwright@1.58.2
+17 silly packumentCache full:https://registry.npmjs.org/playwright cache-miss
+18 http fetch GET 200 https://registry.npmjs.org/playwright 136ms (cache revalidated)
+19 silly packumentCache full:https://registry.npmjs.org/playwright set size:17102361 disposed:false
+20 silly placeDep ROOT playwright@1.58.2 OK for:  want: 1.58.2
+21 silly fetch manifest playwright-core@1.58.2
+22 silly packumentCache full:https://registry.npmjs.org/playwright-core cache-miss
+23 silly fetch manifest fsevents@2.3.2
+24 silly packumentCache full:https://registry.npmjs.org/fsevents cache-miss
+25 http fetch GET 200 https://registry.npmjs.org/fsevents 287ms (cache miss)
+26 silly packumentCache full:https://registry.npmjs.org/fsevents set size:undefined disposed:false
+27 http fetch GET 200 https://registry.npmjs.org/playwright-core 536ms (cache revalidated)
+28 silly packumentCache full:https://registry.npmjs.org/playwright-core set size:18757885 disposed:false
+29 silly placeDep ROOT fsevents@2.3.2 OK for: playwright@1.58.2 want: 2.3.2
+30 silly placeDep ROOT playwright-core@1.58.2 OK for: playwright@1.58.2 want: 1.58.2
+31 silly reify moves {}
+32 silly audit bulk request {
+32 silly audit   playwright: [ '1.58.2' ],
+32 silly audit   fsevents: [ '2.3.2' ],
+32 silly audit   'playwright-core': [ '1.58.2' ]
+32 silly audit }
+33 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\.npm-cache\_npx\520e866687cefe78\node_modules\fsevents
+34 silly reify mark deleted [
+34 silly reify   'D:\\Azad\\Projects\\clone-alma\\.npm-cache\\_npx\\520e866687cefe78\\node_modules\\fsevents'
+34 silly reify ]
+35 http cache playwright-core@https://registry.npmjs.org/playwright-core/-/playwright-core-1.58.2.tgz 1ms (cache hit)
+36 http cache playwright@https://registry.npmjs.org/playwright/-/playwright-1.58.2.tgz 0ms (cache hit)
+37 silly tarball no local data for playwright-core@https://registry.npmjs.org/playwright-core/-/playwright-core-1.58.2.tgz. Extracting by manifest.
+38 silly tarball no local data for playwright@https://registry.npmjs.org/playwright/-/playwright-1.58.2.tgz. Extracting by manifest.
+39 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 383ms
+40 silly audit report {}
+41 http fetch GET 200 https://registry.npmjs.org/playwright-core/-/playwright-core-1.58.2.tgz 1166ms (cache miss)
+42 http fetch GET 200 https://registry.npmjs.org/playwright/-/playwright-1.58.2.tgz 1639ms (cache miss)
+43 verbose cwd D:\Azad\Projects\clone-alma
+44 verbose os Windows_NT 10.0.26300
+45 verbose node v22.14.0
+46 verbose npm  v10.9.2
+47 verbose exit 0
+48 info ok

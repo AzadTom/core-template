@@ -1,0 +1,395 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.2
+2 info using node@v22.14.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\Azad\Projects\clone-alma\.npmrc
+5 silly config load:file:C:\Users\HONOR\.npmrc
+6 silly config load:file:C:\Users\HONOR\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install gsap@3.12.5 swiper@11 lenis@1.1.20 split-type@0.3.4 matter-js@0.20.0 @lottiefiles/lottie-player jquery@3.7.1
+8 verbose argv "install" "gsap@3.12.5" "swiper@11" "lenis@1.1.20" "split-type@0.3.4" "matter-js@0.20.0" "@lottiefiles/lottie-player" "jquery@3.7.1" "--cache" ".npm-cache" "--no-audit" "--no-fund"
+9 verbose logfile logs-max:10 dir:D:\Azad\Projects\clone-alma\.npm-cache\_logs\2026-12-04T16_52_34_611Z-
+10 verbose logfile D:\Azad\Projects\clone-alma\.npm-cache\_logs\2026-12-04T16_52_34_611Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly idealTree buildDeps
+14 silly fetch manifest gsap@3.12.5
+15 silly packumentCache full:https://registry.npmjs.org/gsap cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/gsap 2128ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/gsap set size:undefined disposed:false
+18 silly fetch manifest swiper@11
+19 silly packumentCache full:https://registry.npmjs.org/swiper cache-miss
+20 http fetch GET 200 https://registry.npmjs.org/swiper 1740ms (cache miss)
+21 silly packumentCache full:https://registry.npmjs.org/swiper set size:undefined disposed:false
+22 silly fetch manifest lenis@1.1.20
+23 silly packumentCache full:https://registry.npmjs.org/lenis cache-miss
+24 http fetch GET 200 https://registry.npmjs.org/lenis 490ms (cache miss)
+25 silly packumentCache full:https://registry.npmjs.org/lenis set size:undefined disposed:false
+26 silly fetch manifest react@^19.3.1
+27 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+28 http fetch GET 200 https://registry.npmjs.org/react 260ms (cache revalidated)
+29 silly packumentCache full:https://registry.npmjs.org/react set size:7194605 disposed:false
+30 silly fetch manifest vue@>=3.0.0
+31 silly packumentCache full:https://registry.npmjs.org/vue cache-miss
+32 http fetch GET 200 https://registry.npmjs.org/vue 1430ms (cache miss)
+33 silly packumentCache full:https://registry.npmjs.org/vue set size:undefined disposed:false
+34 silly fetch manifest typescript@^5.9.3
+35 silly packumentCache full:https://registry.npmjs.org/typescript cache-miss
+36 http fetch GET 200 https://registry.npmjs.org/typescript 415ms (cache revalidated)
+37 silly packumentCache full:https://registry.npmjs.org/typescript set size:16010367 disposed:false
+38 silly fetch manifest split-type@0.3.4
+39 silly packumentCache full:https://registry.npmjs.org/split-type cache-miss
+40 http fetch GET 200 https://registry.npmjs.org/split-type 386ms (cache miss)
+41 silly packumentCache full:https://registry.npmjs.org/split-type set size:undefined disposed:false
+42 silly fetch manifest matter-js@0.20.0
+43 silly packumentCache full:https://registry.npmjs.org/matter-js cache-miss
+44 http fetch GET 200 https://registry.npmjs.org/matter-js 629ms (cache miss)
+45 silly packumentCache full:https://registry.npmjs.org/matter-js set size:undefined disposed:false
+46 silly fetch manifest @lottiefiles/lottie-player@*
+47 silly packumentCache full:https://registry.npmjs.org/@lottiefiles%2flottie-player cache-miss
+48 http fetch GET 200 https://registry.npmjs.org/@lottiefiles%2flottie-player 1162ms (cache miss)
+49 silly packumentCache full:https://registry.npmjs.org/@lottiefiles%2flottie-player set size:undefined disposed:false
+50 silly fetch manifest jquery@3.7.1
+51 silly packumentCache full:https://registry.npmjs.org/jquery cache-miss
+52 http fetch GET 200 https://registry.npmjs.org/jquery 611ms (cache miss)
+53 silly packumentCache full:https://registry.npmjs.org/jquery set size:undefined disposed:false
+54 silly placeDep ROOT @lottiefiles/lottie-player@2.0.12 OK for: alva-landing@1.0.0 want: *
+55 silly placeDep ROOT gsap@3.12.5 OK for: alva-landing@1.0.0 want: 3.12.5
+56 silly placeDep ROOT jquery@3.7.1 OK for: alva-landing@1.0.0 want: 3.7.1
+57 silly placeDep ROOT lenis@1.1.20 OK for: alva-landing@1.0.0 want: 1.1.20
+58 silly placeDep ROOT matter-js@0.20.0 OK for: alva-landing@1.0.0 want: 0.20.0
+59 silly placeDep ROOT split-type@0.3.4 OK for: alva-landing@1.0.0 want: 0.3.4
+60 silly placeDep ROOT swiper@11.2.10 OK for: alva-landing@1.0.0 want: 11
+61 silly fetch manifest lit@^2.1.2
+62 silly packumentCache full:https://registry.npmjs.org/lit cache-miss
+63 silly fetch manifest pako@^2.0.4
+64 silly packumentCache full:https://registry.npmjs.org/pako cache-miss
+65 silly fetch manifest lottie-web@^5.12.2
+66 silly packumentCache full:https://registry.npmjs.org/lottie-web cache-miss
+67 silly fetch manifest @types/pako@^1.0.1
+68 silly packumentCache full:https://registry.npmjs.org/@types%2fpako cache-miss
+69 silly fetch manifest resize-observer-polyfill@^1.5.1
+70 silly packumentCache full:https://registry.npmjs.org/resize-observer-polyfill cache-miss
+71 http fetch GET 200 https://registry.npmjs.org/lit 370ms (cache miss)
+72 silly packumentCache full:https://registry.npmjs.org/lit set size:undefined disposed:false
+73 http fetch GET 200 https://registry.npmjs.org/resize-observer-polyfill 943ms (cache miss)
+74 silly packumentCache full:https://registry.npmjs.org/resize-observer-polyfill set size:undefined disposed:false
+75 http fetch GET 200 https://registry.npmjs.org/@types%2fpako 945ms (cache miss)
+76 silly packumentCache full:https://registry.npmjs.org/@types%2fpako set size:undefined disposed:false
+77 http fetch GET 200 https://registry.npmjs.org/pako 947ms (cache miss)
+78 silly packumentCache full:https://registry.npmjs.org/pako set size:undefined disposed:false
+79 http fetch GET 200 https://registry.npmjs.org/lottie-web 1364ms (cache miss)
+80 silly packumentCache full:https://registry.npmjs.org/lottie-web set size:undefined disposed:false
+81 silly placeDep ROOT @types/pako@1.0.7 OK for: @lottiefiles/lottie-player@2.0.12 want: ^1.0.1
+82 silly placeDep ROOT lit@2.8.0 OK for: @lottiefiles/lottie-player@2.0.12 want: ^2.1.2
+83 silly placeDep ROOT lottie-web@5.13.0 OK for: @lottiefiles/lottie-player@2.0.12 want: ^5.12.2
+84 silly placeDep ROOT pako@2.2.0 OK for: @lottiefiles/lottie-player@2.0.12 want: ^2.0.4
+85 silly placeDep ROOT resize-observer-polyfill@1.5.1 OK for: @lottiefiles/lottie-player@2.0.12 want: ^1.5.1
+86 silly fetch manifest lit-html@^2.8.0
+87 silly packumentCache full:https://registry.npmjs.org/lit-html cache-miss
+88 silly fetch manifest lit-element@^3.3.0
+89 silly packumentCache full:https://registry.npmjs.org/lit-element cache-miss
+90 silly fetch manifest @lit/reactive-element@^1.6.0
+91 silly packumentCache full:https://registry.npmjs.org/@lit%2freactive-element cache-miss
+92 http fetch GET 200 https://registry.npmjs.org/@lit%2freactive-element 202ms (cache miss)
+93 silly packumentCache full:https://registry.npmjs.org/@lit%2freactive-element set size:undefined disposed:false
+94 http fetch GET 200 https://registry.npmjs.org/lit-element 482ms (cache miss)
+95 silly packumentCache full:https://registry.npmjs.org/lit-element set size:undefined disposed:false
+96 http fetch GET 200 https://registry.npmjs.org/lit-html 591ms (cache miss)
+97 silly packumentCache full:https://registry.npmjs.org/lit-html set size:undefined disposed:false
+98 silly placeDep ROOT @lit/reactive-element@1.6.3 OK for: lit@2.8.0 want: ^1.6.0
+99 silly placeDep ROOT lit-element@3.3.3 OK for: lit@2.8.0 want: ^3.3.0
+100 silly placeDep ROOT lit-html@2.8.0 OK for: lit@2.8.0 want: ^2.8.0
+101 silly fetch manifest @lit-labs/ssr-dom-shim@^1.0.0
+102 silly packumentCache full:https://registry.npmjs.org/@lit-labs%2fssr-dom-shim cache-miss
+103 silly fetch manifest @lit-labs/ssr-dom-shim@^1.1.0
+104 silly packumentCache full:https://registry.npmjs.org/@lit-labs%2fssr-dom-shim cache-miss
+105 silly fetch manifest @types/trusted-types@^2.0.2
+106 silly packumentCache full:https://registry.npmjs.org/@types%2ftrusted-types cache-miss
+107 http fetch GET 200 https://registry.npmjs.org/@lit-labs%2fssr-dom-shim 141ms (cache miss)
+108 silly packumentCache full:https://registry.npmjs.org/@lit-labs%2fssr-dom-shim set size:undefined disposed:false
+109 http fetch GET 200 https://registry.npmjs.org/@lit-labs%2fssr-dom-shim 143ms (cache miss)
+110 silly packumentCache full:https://registry.npmjs.org/@lit-labs%2fssr-dom-shim set size:undefined disposed:false
+111 http fetch GET 200 https://registry.npmjs.org/@types%2ftrusted-types 445ms (cache miss)
+112 silly packumentCache full:https://registry.npmjs.org/@types%2ftrusted-types set size:undefined disposed:false
+113 silly placeDep ROOT @lit-labs/ssr-dom-shim@1.6.0 OK for: @lit/reactive-element@1.6.3 want: ^1.0.0
+114 silly placeDep ROOT @types/trusted-types@2.0.7 OK for: lit-html@2.8.0 want: ^2.0.2
+115 silly reify moves {}
+116 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@next\swc-win32-arm64-msvc
+117 silly reify mark deleted [
+117 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@next\\swc-win32-arm64-msvc'
+117 silly reify ]
+118 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@next\swc-linux-x64-musl
+119 silly reify mark deleted [
+119 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@next\\swc-linux-x64-musl'
+119 silly reify ]
+120 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@next\swc-linux-x64-gnu
+121 silly reify mark deleted [
+121 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@next\\swc-linux-x64-gnu'
+121 silly reify ]
+122 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@next\swc-linux-arm64-musl
+123 silly reify mark deleted [
+123 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@next\\swc-linux-arm64-musl'
+123 silly reify ]
+124 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@next\swc-linux-arm64-gnu
+125 silly reify mark deleted [
+125 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@next\\swc-linux-arm64-gnu'
+125 silly reify ]
+126 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@next\swc-darwin-x64
+127 silly reify mark deleted [
+127 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@next\\swc-darwin-x64'
+127 silly reify ]
+128 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@next\swc-darwin-arm64
+129 silly reify mark deleted [
+129 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@next\\swc-darwin-arm64'
+129 silly reify ]
+130 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@next\safe-image-optimization-win32-arm64-msvc
+131 silly reify mark deleted [
+131 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@next\\safe-image-optimization-win32-arm64-msvc'
+131 silly reify ]
+132 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@next\safe-image-optimization-webcontainers-wasm
+133 silly reify mark deleted [
+133 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@next\\safe-image-optimization-webcontainers-wasm'
+133 silly reify ]
+134 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@next\safe-image-optimization-linux-x64-musl
+135 silly reify mark deleted [
+135 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@next\\safe-image-optimization-linux-x64-musl'
+135 silly reify ]
+136 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@next\safe-image-optimization-linux-x64-gnu
+137 silly reify mark deleted [
+137 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@next\\safe-image-optimization-linux-x64-gnu'
+137 silly reify ]
+138 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@next\safe-image-optimization-linux-riscv64-gnu
+139 silly reify mark deleted [
+139 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@next\\safe-image-optimization-linux-riscv64-gnu'
+139 silly reify ]
+140 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@next\safe-image-optimization-linux-arm64-musl
+141 silly reify mark deleted [
+141 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@next\\safe-image-optimization-linux-arm64-musl'
+141 silly reify ]
+142 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@next\safe-image-optimization-linux-arm64-gnu
+143 silly reify mark deleted [
+143 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@next\\safe-image-optimization-linux-arm64-gnu'
+143 silly reify ]
+144 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@next\safe-image-optimization-freebsd-wasm
+145 silly reify mark deleted [
+145 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@next\\safe-image-optimization-freebsd-wasm'
+145 silly reify ]
+146 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@next\safe-image-optimization-darwin-x64
+147 silly reify mark deleted [
+147 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@next\\safe-image-optimization-darwin-x64'
+147 silly reify ]
+148 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@next\safe-image-optimization-darwin-arm64
+149 silly reify mark deleted [
+149 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@next\\safe-image-optimization-darwin-arm64'
+149 silly reify ]
+150 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-win32-ia32
+151 silly reify mark deleted [
+151 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-win32-ia32'
+151 silly reify ]
+152 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-win32-arm64
+153 silly reify mark deleted [
+153 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-win32-arm64'
+153 silly reify ]
+154 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-webcontainers-wasm32
+155 silly reify mark deleted [
+155 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-webcontainers-wasm32'
+155 silly reify ]
+156 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-linuxmusl-x64
+157 silly reify mark deleted [
+157 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-linuxmusl-x64'
+157 silly reify ]
+158 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-linuxmusl-arm64
+159 silly reify mark deleted [
+159 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-linuxmusl-arm64'
+159 silly reify ]
+160 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-linux-x64
+161 silly reify mark deleted [
+161 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-linux-x64'
+161 silly reify ]
+162 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-linux-s390x
+163 silly reify mark deleted [
+163 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-linux-s390x'
+163 silly reify ]
+164 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-linux-riscv64
+165 silly reify mark deleted [
+165 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-linux-riscv64'
+165 silly reify ]
+166 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-linux-ppc64
+167 silly reify mark deleted [
+167 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-linux-ppc64'
+167 silly reify ]
+168 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-linux-arm64
+169 silly reify mark deleted [
+169 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-linux-arm64'
+169 silly reify ]
+170 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-linux-arm
+171 silly reify mark deleted [
+171 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-linux-arm'
+171 silly reify ]
+172 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-libvips-linuxmusl-x64
+173 silly reify mark deleted [
+173 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-libvips-linuxmusl-x64'
+173 silly reify ]
+174 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-libvips-linuxmusl-arm64
+175 silly reify mark deleted [
+175 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-libvips-linuxmusl-arm64'
+175 silly reify ]
+176 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-libvips-linux-x64
+177 silly reify mark deleted [
+177 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-libvips-linux-x64'
+177 silly reify ]
+178 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-libvips-linux-s390x
+179 silly reify mark deleted [
+179 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-libvips-linux-s390x'
+179 silly reify ]
+180 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-libvips-linux-riscv64
+181 silly reify mark deleted [
+181 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-libvips-linux-riscv64'
+181 silly reify ]
+182 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-libvips-linux-ppc64
+183 silly reify mark deleted [
+183 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-libvips-linux-ppc64'
+183 silly reify ]
+184 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-libvips-linux-arm64
+185 silly reify mark deleted [
+185 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-libvips-linux-arm64'
+185 silly reify ]
+186 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-libvips-linux-arm
+187 silly reify mark deleted [
+187 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-libvips-linux-arm'
+187 silly reify ]
+188 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-libvips-darwin-x64
+189 silly reify mark deleted [
+189 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-libvips-darwin-x64'
+189 silly reify ]
+190 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-libvips-darwin-arm64
+191 silly reify mark deleted [
+191 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-libvips-darwin-arm64'
+191 silly reify ]
+192 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-freebsd-wasm32
+193 silly reify mark deleted [
+193 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-freebsd-wasm32'
+193 silly reify ]
+194 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-darwin-x64
+195 silly reify mark deleted [
+195 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-darwin-x64'
+195 silly reify ]
+196 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-darwin-arm64
+197 silly reify mark deleted [
+197 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-darwin-arm64'
+197 silly reify ]
+198 http cache @lit-labs/ssr-dom-shim@https://registry.npmjs.org/@lit-labs/ssr-dom-shim/-/ssr-dom-shim-1.6.0.tgz 0ms (cache hit)
+199 http cache @types/trusted-types@https://registry.npmjs.org/@types/trusted-types/-/trusted-types-2.0.7.tgz 0ms (cache hit)
+200 http cache lit-html@https://registry.npmjs.org/lit-html/-/lit-html-2.8.0.tgz 0ms (cache hit)
+201 http cache @lit/reactive-element@https://registry.npmjs.org/@lit/reactive-element/-/reactive-element-1.6.3.tgz 0ms (cache hit)
+202 http cache lit-element@https://registry.npmjs.org/lit-element/-/lit-element-3.3.3.tgz 0ms (cache hit)
+203 http cache resize-observer-polyfill@https://registry.npmjs.org/resize-observer-polyfill/-/resize-observer-polyfill-1.5.1.tgz 0ms (cache hit)
+204 http cache lottie-web@https://registry.npmjs.org/lottie-web/-/lottie-web-5.13.0.tgz 0ms (cache hit)
+205 http cache @types/pako@https://registry.npmjs.org/@types/pako/-/pako-1.0.7.tgz 0ms (cache hit)
+206 http cache pako@https://registry.npmjs.org/pako/-/pako-2.2.0.tgz 0ms (cache hit)
+207 http cache lit@https://registry.npmjs.org/lit/-/lit-2.8.0.tgz 0ms (cache hit)
+208 http cache swiper@https://registry.npmjs.org/swiper/-/swiper-11.2.10.tgz 0ms (cache hit)
+209 http cache matter-js@https://registry.npmjs.org/matter-js/-/matter-js-0.20.0.tgz 0ms (cache hit)
+210 http cache split-type@https://registry.npmjs.org/split-type/-/split-type-0.3.4.tgz 0ms (cache hit)
+211 http cache jquery@https://registry.npmjs.org/jquery/-/jquery-3.7.1.tgz 0ms (cache hit)
+212 http cache lenis@https://registry.npmjs.org/lenis/-/lenis-1.1.20.tgz 0ms (cache hit)
+213 http cache gsap@https://registry.npmjs.org/gsap/-/gsap-3.12.5.tgz 0ms (cache hit)
+214 http cache @lottiefiles/lottie-player@https://registry.npmjs.org/@lottiefiles/lottie-player/-/lottie-player-2.0.12.tgz 0ms (cache hit)
+215 silly tarball no local data for @lit-labs/ssr-dom-shim@https://registry.npmjs.org/@lit-labs/ssr-dom-shim/-/ssr-dom-shim-1.6.0.tgz. Extracting by manifest.
+216 silly tarball no local data for @types/trusted-types@https://registry.npmjs.org/@types/trusted-types/-/trusted-types-2.0.7.tgz. Extracting by manifest.
+217 silly tarball no local data for lit-html@https://registry.npmjs.org/lit-html/-/lit-html-2.8.0.tgz. Extracting by manifest.
+218 silly tarball no local data for @lit/reactive-element@https://registry.npmjs.org/@lit/reactive-element/-/reactive-element-1.6.3.tgz. Extracting by manifest.
+219 silly tarball no local data for lit-element@https://registry.npmjs.org/lit-element/-/lit-element-3.3.3.tgz. Extracting by manifest.
+220 silly tarball no local data for resize-observer-polyfill@https://registry.npmjs.org/resize-observer-polyfill/-/resize-observer-polyfill-1.5.1.tgz. Extracting by manifest.
+221 silly tarball no local data for lottie-web@https://registry.npmjs.org/lottie-web/-/lottie-web-5.13.0.tgz. Extracting by manifest.
+222 silly tarball no local data for @types/pako@https://registry.npmjs.org/@types/pako/-/pako-1.0.7.tgz. Extracting by manifest.
+223 silly tarball no local data for pako@https://registry.npmjs.org/pako/-/pako-2.2.0.tgz. Extracting by manifest.
+224 silly tarball no local data for lit@https://registry.npmjs.org/lit/-/lit-2.8.0.tgz. Extracting by manifest.
+225 silly tarball no local data for swiper@https://registry.npmjs.org/swiper/-/swiper-11.2.10.tgz. Extracting by manifest.
+226 silly tarball no local data for matter-js@https://registry.npmjs.org/matter-js/-/matter-js-0.20.0.tgz. Extracting by manifest.
+227 silly tarball no local data for split-type@https://registry.npmjs.org/split-type/-/split-type-0.3.4.tgz. Extracting by manifest.
+228 silly tarball no local data for jquery@https://registry.npmjs.org/jquery/-/jquery-3.7.1.tgz. Extracting by manifest.
+229 silly tarball no local data for lenis@https://registry.npmjs.org/lenis/-/lenis-1.1.20.tgz. Extracting by manifest.
+230 silly tarball no local data for gsap@https://registry.npmjs.org/gsap/-/gsap-3.12.5.tgz. Extracting by manifest.
+231 silly tarball no local data for @lottiefiles/lottie-player@https://registry.npmjs.org/@lottiefiles/lottie-player/-/lottie-player-2.0.12.tgz. Extracting by manifest.
+232 http fetch GET 200 https://registry.npmjs.org/@types/trusted-types/-/trusted-types-2.0.7.tgz 298ms (cache miss)
+233 http fetch GET 200 https://registry.npmjs.org/@lit-labs/ssr-dom-shim/-/ssr-dom-shim-1.6.0.tgz 342ms (cache miss)
+234 http fetch GET 200 https://registry.npmjs.org/lit-element/-/lit-element-3.3.3.tgz 608ms (cache miss)
+235 http fetch GET 200 https://registry.npmjs.org/resize-observer-polyfill/-/resize-observer-polyfill-1.5.1.tgz 946ms (cache miss)
+236 http fetch GET 200 https://registry.npmjs.org/@lit/reactive-element/-/reactive-element-1.6.3.tgz 1005ms (cache miss)
+237 http fetch GET 200 https://registry.npmjs.org/split-type/-/split-type-0.3.4.tgz 1006ms (cache miss)
+238 http fetch GET 200 https://registry.npmjs.org/@types/pako/-/pako-1.0.7.tgz 1143ms (cache miss)
+239 http fetch GET 200 https://registry.npmjs.org/lenis/-/lenis-1.1.20.tgz 1179ms (cache miss)
+240 http fetch GET 200 https://registry.npmjs.org/lit/-/lit-2.8.0.tgz 1271ms (cache miss)
+241 http fetch GET 200 https://registry.npmjs.org/matter-js/-/matter-js-0.20.0.tgz 1351ms (cache miss)
+242 http fetch GET 200 https://registry.npmjs.org/lit-html/-/lit-html-2.8.0.tgz 1480ms (cache miss)
+243 http fetch GET 200 https://registry.npmjs.org/pako/-/pako-2.2.0.tgz 2005ms (cache miss)
+244 http fetch GET 200 https://registry.npmjs.org/jquery/-/jquery-3.7.1.tgz 2011ms (cache miss)
+245 http fetch GET 200 https://registry.npmjs.org/swiper/-/swiper-11.2.10.tgz 2316ms (cache miss)
+246 http fetch GET 200 https://registry.npmjs.org/@lottiefiles/lottie-player/-/lottie-player-2.0.12.tgz 4520ms (cache miss)
+247 http fetch GET 200 https://registry.npmjs.org/gsap/-/gsap-3.12.5.tgz 4715ms (cache miss)
+248 http fetch GET 200 https://registry.npmjs.org/lottie-web/-/lottie-web-5.13.0.tgz 4751ms (cache miss)
+249 silly ADD node_modules/@types/trusted-types
+250 silly ADD node_modules/@lit-labs/ssr-dom-shim
+251 silly ADD node_modules/lit-html
+252 silly ADD node_modules/lit-element
+253 silly ADD node_modules/@lit/reactive-element
+254 silly ADD node_modules/resize-observer-polyfill
+255 silly ADD node_modules/pako
+256 silly ADD node_modules/lottie-web
+257 silly ADD node_modules/lit
+258 silly ADD node_modules/@types/pako
+259 silly ADD node_modules/swiper
+260 silly ADD node_modules/split-type
+261 silly ADD node_modules/matter-js
+262 silly ADD node_modules/lenis
+263 silly ADD node_modules/jquery
+264 silly ADD node_modules/gsap
+265 silly ADD node_modules/@lottiefiles/lottie-player
+266 silly ADD
+267 silly ADD
+268 silly ADD
+269 silly ADD
+270 silly ADD
+271 silly ADD
+272 silly ADD
+273 silly ADD
+274 silly ADD
+275 silly ADD
+276 silly ADD
+277 silly ADD
+278 silly ADD
+279 silly ADD
+280 silly ADD
+281 silly ADD
+282 silly ADD
+283 silly ADD
+284 silly ADD
+285 silly ADD
+286 silly ADD
+287 silly ADD
+288 silly ADD
+289 silly ADD
+290 silly ADD
+291 silly ADD
+292 silly ADD
+293 silly ADD
+294 silly ADD
+295 silly ADD
+296 silly ADD
+297 silly ADD
+298 silly ADD
+299 silly ADD
+300 silly ADD
+301 silly ADD
+302 silly ADD
+303 silly ADD
+304 silly ADD
+305 silly ADD
+306 silly ADD
+307 verbose cwd D:\Azad\Projects\clone-alma
+308 verbose os Windows_NT 10.0.26300
+309 verbose node v22.14.0
+310 verbose npm  v10.9.2
+311 verbose exit 0
+312 info ok

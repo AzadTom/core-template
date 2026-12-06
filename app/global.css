@@ -1,0 +1,21 @@
+﻿@import "tailwindcss" source(none);
+@source "./";
+
+@theme {
+  --font-sans: "General Sans", Arial, sans-serif;
+  --color-paper: #fbf8f3;
+  --color-sand: #f3ede3;
+  --color-ink: #171512;
+  --color-copy: #5e5952;
+  --color-muted: #6f685e;
+  --color-soft: #b8b1a6;
+  --color-rule: #e6dfd3;
+  --color-rule-dark: #fbf8f329;
+  --color-peach: #ff9a66;
+  --color-blush: #ffe3d0;
+  --color-rust: #b4481c;
+  --breakpoint-tablet: 810px;
+  --breakpoint-desktop: 1200px;
+}
+
+@custom-variant mobile (@media (width < 810px));

@@ -1,0 +1,235 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.2
+2 info using node@v22.14.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\Azad\Projects\clone-alma\.npmrc
+5 silly config load:file:C:\Users\HONOR\.npmrc
+6 silly config load:file:C:\Users\HONOR\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install @types/matter-js
+8 verbose argv "install" "--save-dev" "@types/matter-js" "--cache" ".npm-cache" "--no-audit" "--no-fund"
+9 verbose logfile logs-max:10 dir:D:\Azad\Projects\clone-alma\.npm-cache\_logs\2026-12-04T17_01_26_287Z-
+10 verbose logfile D:\Azad\Projects\clone-alma\.npm-cache\_logs\2026-12-04T17_01_26_287Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly idealTree buildDeps
+14 silly fetch manifest @types/matter-js@*
+15 silly packumentCache full:https://registry.npmjs.org/@types%2fmatter-js cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/@types%2fmatter-js 1969ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/@types%2fmatter-js set size:undefined disposed:false
+18 silly placeDep ROOT @types/matter-js@0.20.2 OK for: alva-landing@1.0.0 want: *
+19 silly reify moves {}
+20 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@next\swc-win32-arm64-msvc
+21 silly reify mark deleted [
+21 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@next\\swc-win32-arm64-msvc'
+21 silly reify ]
+22 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@next\swc-linux-x64-musl
+23 silly reify mark deleted [
+23 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@next\\swc-linux-x64-musl'
+23 silly reify ]
+24 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@next\swc-linux-x64-gnu
+25 silly reify mark deleted [
+25 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@next\\swc-linux-x64-gnu'
+25 silly reify ]
+26 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@next\swc-linux-arm64-musl
+27 silly reify mark deleted [
+27 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@next\\swc-linux-arm64-musl'
+27 silly reify ]
+28 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@next\swc-linux-arm64-gnu
+29 silly reify mark deleted [
+29 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@next\\swc-linux-arm64-gnu'
+29 silly reify ]
+30 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@next\swc-darwin-x64
+31 silly reify mark deleted [
+31 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@next\\swc-darwin-x64'
+31 silly reify ]
+32 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@next\swc-darwin-arm64
+33 silly reify mark deleted [
+33 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@next\\swc-darwin-arm64'
+33 silly reify ]
+34 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@next\safe-image-optimization-win32-arm64-msvc
+35 silly reify mark deleted [
+35 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@next\\safe-image-optimization-win32-arm64-msvc'
+35 silly reify ]
+36 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@next\safe-image-optimization-webcontainers-wasm
+37 silly reify mark deleted [
+37 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@next\\safe-image-optimization-webcontainers-wasm'
+37 silly reify ]
+38 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@next\safe-image-optimization-linux-x64-musl
+39 silly reify mark deleted [
+39 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@next\\safe-image-optimization-linux-x64-musl'
+39 silly reify ]
+40 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@next\safe-image-optimization-linux-x64-gnu
+41 silly reify mark deleted [
+41 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@next\\safe-image-optimization-linux-x64-gnu'
+41 silly reify ]
+42 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@next\safe-image-optimization-linux-riscv64-gnu
+43 silly reify mark deleted [
+43 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@next\\safe-image-optimization-linux-riscv64-gnu'
+43 silly reify ]
+44 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@next\safe-image-optimization-linux-arm64-musl
+45 silly reify mark deleted [
+45 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@next\\safe-image-optimization-linux-arm64-musl'
+45 silly reify ]
+46 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@next\safe-image-optimization-linux-arm64-gnu
+47 silly reify mark deleted [
+47 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@next\\safe-image-optimization-linux-arm64-gnu'
+47 silly reify ]
+48 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@next\safe-image-optimization-freebsd-wasm
+49 silly reify mark deleted [
+49 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@next\\safe-image-optimization-freebsd-wasm'
+49 silly reify ]
+50 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@next\safe-image-optimization-darwin-x64
+51 silly reify mark deleted [
+51 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@next\\safe-image-optimization-darwin-x64'
+51 silly reify ]
+52 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@next\safe-image-optimization-darwin-arm64
+53 silly reify mark deleted [
+53 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@next\\safe-image-optimization-darwin-arm64'
+53 silly reify ]
+54 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-win32-ia32
+55 silly reify mark deleted [
+55 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-win32-ia32'
+55 silly reify ]
+56 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-win32-arm64
+57 silly reify mark deleted [
+57 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-win32-arm64'
+57 silly reify ]
+58 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-webcontainers-wasm32
+59 silly reify mark deleted [
+59 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-webcontainers-wasm32'
+59 silly reify ]
+60 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-linuxmusl-x64
+61 silly reify mark deleted [
+61 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-linuxmusl-x64'
+61 silly reify ]
+62 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-linuxmusl-arm64
+63 silly reify mark deleted [
+63 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-linuxmusl-arm64'
+63 silly reify ]
+64 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-linux-x64
+65 silly reify mark deleted [
+65 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-linux-x64'
+65 silly reify ]
+66 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-linux-s390x
+67 silly reify mark deleted [
+67 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-linux-s390x'
+67 silly reify ]
+68 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-linux-riscv64
+69 silly reify mark deleted [
+69 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-linux-riscv64'
+69 silly reify ]
+70 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-linux-ppc64
+71 silly reify mark deleted [
+71 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-linux-ppc64'
+71 silly reify ]
+72 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-linux-arm64
+73 silly reify mark deleted [
+73 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-linux-arm64'
+73 silly reify ]
+74 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-linux-arm
+75 silly reify mark deleted [
+75 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-linux-arm'
+75 silly reify ]
+76 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-libvips-linuxmusl-x64
+77 silly reify mark deleted [
+77 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-libvips-linuxmusl-x64'
+77 silly reify ]
+78 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-libvips-linuxmusl-arm64
+79 silly reify mark deleted [
+79 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-libvips-linuxmusl-arm64'
+79 silly reify ]
+80 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-libvips-linux-x64
+81 silly reify mark deleted [
+81 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-libvips-linux-x64'
+81 silly reify ]
+82 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-libvips-linux-s390x
+83 silly reify mark deleted [
+83 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-libvips-linux-s390x'
+83 silly reify ]
+84 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-libvips-linux-riscv64
+85 silly reify mark deleted [
+85 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-libvips-linux-riscv64'
+85 silly reify ]
+86 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-libvips-linux-ppc64
+87 silly reify mark deleted [
+87 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-libvips-linux-ppc64'
+87 silly reify ]
+88 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-libvips-linux-arm64
+89 silly reify mark deleted [
+89 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-libvips-linux-arm64'
+89 silly reify ]
+90 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-libvips-linux-arm
+91 silly reify mark deleted [
+91 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-libvips-linux-arm'
+91 silly reify ]
+92 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-libvips-darwin-x64
+93 silly reify mark deleted [
+93 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-libvips-darwin-x64'
+93 silly reify ]
+94 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-libvips-darwin-arm64
+95 silly reify mark deleted [
+95 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-libvips-darwin-arm64'
+95 silly reify ]
+96 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-freebsd-wasm32
+97 silly reify mark deleted [
+97 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-freebsd-wasm32'
+97 silly reify ]
+98 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-darwin-x64
+99 silly reify mark deleted [
+99 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-darwin-x64'
+99 silly reify ]
+100 verbose reify failed optional dependency D:\Azad\Projects\clone-alma\node_modules\@img\sharp-darwin-arm64
+101 silly reify mark deleted [
+101 silly reify   'D:\\Azad\\Projects\\clone-alma\\node_modules\\@img\\sharp-darwin-arm64'
+101 silly reify ]
+102 http cache @types/matter-js@https://registry.npmjs.org/@types/matter-js/-/matter-js-0.20.2.tgz 0ms (cache hit)
+103 silly tarball no local data for @types/matter-js@https://registry.npmjs.org/@types/matter-js/-/matter-js-0.20.2.tgz. Extracting by manifest.
+104 http fetch GET 200 https://registry.npmjs.org/@types/matter-js/-/matter-js-0.20.2.tgz 676ms (cache miss)
+105 silly ADD node_modules/@types/matter-js
+106 silly ADD
+107 silly ADD
+108 silly ADD
+109 silly ADD
+110 silly ADD
+111 silly ADD
+112 silly ADD
+113 silly ADD
+114 silly ADD
+115 silly ADD
+116 silly ADD
+117 silly ADD
+118 silly ADD
+119 silly ADD
+120 silly ADD
+121 silly ADD
+122 silly ADD
+123 silly ADD
+124 silly ADD
+125 silly ADD
+126 silly ADD
+127 silly ADD
+128 silly ADD
+129 silly ADD
+130 silly ADD
+131 silly ADD
+132 silly ADD
+133 silly ADD
+134 silly ADD
+135 silly ADD
+136 silly ADD
+137 silly ADD
+138 silly ADD
+139 silly ADD
+140 silly ADD
+141 silly ADD
+142 silly ADD
+143 silly ADD
+144 silly ADD
+145 silly ADD
+146 silly ADD
+147 verbose cwd D:\Azad\Projects\clone-alma
+148 verbose os Windows_NT 10.0.26300
+149 verbose node v22.14.0
+150 verbose npm  v10.9.2
+151 verbose exit 0
+152 info ok
