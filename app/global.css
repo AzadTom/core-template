@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --breakpoint-tablet: 810px;
+  --breakpoint-laptop: 1280px;
+  --breakpoint-wide: 1600px;
+  --color-navy: #000b4d;
+  --color-deep: #000942;
+  --color-lime: #f7ffa5;
+  --color-cream: #f3f6ca;
+  --color-panel: #1a245f;
+  --color-panel-open: #262f68;
+  --color-paper: #fff;
+  --font-display: "Stack Sans Headline", Arial, sans-serif;
+}
